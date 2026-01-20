@@ -1,0 +1,84 @@
+/* Navbar wrapper */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center; /* CENTER NAV */
+  align-items: center;
+  gap: 55px;
+
+  padding: 18px 0;
+
+  /* Animated professional background */
+  background: linear-gradient(
+    120deg,
+    #0f2027,
+    #203a43,
+    #2c5364
+  );
+  background-size: 200% 200%;
+  animation: gradientMove 8s ease infinite;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Nav links */
+.navbar a {
+  position: relative;
+  text-decoration: none;
+  color: #eaeaea;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+
+  padding: 6px 2px;
+
+  transition: color 0.3s ease;
+}
+
+/* Hover text color */
+.navbar a:hover {
+  color: #00e5ff;
+}
+
+/* Underline animation */
+.navbar a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+
+  width: 0%;
+  height: 2px;
+  background: #00e5ff;
+
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* Active route style */
+.navbar a.active {
+  color: #00e5ff;
+}
+
+.navbar a.active::after {
+  width: 100%;
+}
+
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

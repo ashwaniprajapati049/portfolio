@@ -1,34 +1,67 @@
-<section class="hero-only">
-  <div class="hero-content">
-
-<div class="hero-avatar">
-  <div class="avatar-ring">
-    <img src="ash.png" alt="Ashwani Prajapati" />
+<section class="hero-professional">
+  <div class="hero-bg">
+    <div class="bg-grid"></div>
+    <div class="bg-shine"></div>
   </div>
-</div>
+  <div class="hero-container" [class.visible]="isVisible">
+     <div class="profile-section">
+      <div class="profile-card">
+        <div class="avatar-professional">
+          <img src="ash.png" alt="Ashwani Prajapati" class="profile-img" />
+          <div class="online-indicator"></div>
+        </div>
+        <h3 class="profile-name">Ashwani Prajapati</h3>
+        <p class="profile-title">
+          {{ currentSubtitle }}
+         </p>
+      </div>
+    </div>
+    <div class="content-section">
+      <div class="hero-text">
+        <h2 class="greeting">Hi, I’m Ashwani</h2>
+       <p class="tagline">
+  Full-Stack Developer with hands-on experience at <strong>Intellibuddies</strong>,
+  building scalable <strong>Angular</strong> and <strong>.NET</strong> based
+  enterprise dashboards, control-room systems, and production-ready web applications.
+</p>
 
-    <h1>
-       Hello I'm
-      Ashwani <span class="highlight">Prajapati</span>
-    </h1>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">6+</div>
+            <span>Projects</span>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">1</div>
+            <span>Year Experience</span>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">15+</div>
+            <span>Technologies</span>
+          </div>
+        </div>
+        <div class="cta-buttons">
+            <span routerLink="/portfolio/projects" class="btn-outline">
+            View Projects</span>
+          <span routerLink="/portfolio/contact" class="btn-outline">
+            Contact Me
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    <h2>Junior Software Developer</h2>
-    <h3>VIT Infotech(Bengaluru)</h3>
-
-
-    <p class="hero-intro">
-      I build clean, scalable, and enterprise-ready web applications.
-      Passionate about crafting reliable frontend experiences with
-      Angular and powerful backend systems using .NET and REST APIs.
-    </p>
-
-    <div class="hero-actions">
-      <a routerLink="/portfolio/projects" class="btn primary">
-        View My Work
-      </a>
-      <a routerLink="/portfolio/contact" class="btn ghost">
-        Get in Touch
-      </a>
+  <div class="tech-stack-bar">
+    <h4>Preferred Stack :</h4>
+    <div class="tech-icons">
+           <div class="tech-item">Java</div>
+               <div class="tech-item">SpringBoot</div>
+                <div class="tech-item">C#</div>
+                  <div class="tech-item">.NET</div>
+                          <div class="tech-item">C</div>
+      <div class="tech-item">Angular</div>
+      <div class="tech-item">TypeScript</div>
+      <div class="tech-item">LINUX</div>
+      <div class="tech-item">MySQL</div>
     </div>
   </div>
 </section>
